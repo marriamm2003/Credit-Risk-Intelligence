@@ -1,0 +1,10 @@
+
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
+
+*.joblib
+credit_risk_ml_outputs.zip

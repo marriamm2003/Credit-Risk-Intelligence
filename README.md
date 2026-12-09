@@ -114,6 +114,12 @@ The notebook is designed for Google Colab.
 
 The Power BI report uses the CSV files included in this repository. Local data-source paths may need to be updated when opening the PBIX file on another computer.
 
+## Trained Model Artifacts
+
+The trained `.joblib` model files are not included in this repository to keep it lightweight.
+
+All models can be reproduced by running the training and evaluation sections of the Jupyter Notebook. The repository includes the notebook and the exported evaluation results.
+
 ## Limitations
 
 - The dataset represents simulated credit bureau information, not verified records from a real financial institution.

@@ -96,7 +96,7 @@ A separate Linear Regression experiment estimated `loan_int_rate`; it did not pr
 
 ## Repository Structure
 
-- `notebooks/` — Main analysis and modeling notebook.
+- `notebook/` — Main analysis and modeling notebook.
 - `data/` — Raw, processed, and Power BI portfolio datasets.
 - `outputs/` — Model evaluation results and prediction exports.
 - `powerbi/` — Power BI dashboard file.

@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.2",
+  "numpy": "2.0.2",
+  "data_sha256": "ce3c6d2167717bf1627d1c0c81cbccd28323cd4aa7b96d542599366d5ff6aac8",
+  "rows": 32416,
+  "train": 25932,
+  "holdout": 6484,
+  "problem_in_train": 7,
+  "problem_in_holdout": 0,
+  "gained": 244,
+  "lost": 37
+}

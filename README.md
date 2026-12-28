@@ -15,7 +15,7 @@ Explores portfolio composition, default rates across loan grades and purposes, h
 
 ### 2. Predictive Model Performance
 
-![Predictive Model Performance](images/predictive-model-performance.png)
+![Predictive Model Performance](images/portofolio-risk-overview.png)
 
 Compares machine learning models across different feature scenarios and evaluates Applicant-Level versus Underwriting-Level default prediction performance.
 

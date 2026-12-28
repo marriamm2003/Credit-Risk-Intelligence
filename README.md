@@ -9,13 +9,13 @@ An end-to-end data analytics project exploring credit portfolio risk patterns, d
 
 ### 1. Portfolio Risk Overview
 
-![Portfolio Risk Overview](images\Credit Risk Intelligence.png)
+![Portfolio Risk Overview](images\portfolio-risk-overview.png)
 
 Explores portfolio composition, default rates across loan grades and purposes, home ownership patterns, and the relationship between loan burden and previous default history.
 
 ### 2. Predictive Model Performance
 
-![Predictive Model Performance](images\Predictive Model Performance.png")
+![Predictive Model Performance](images\predictive-model-performance.png")
 
 Compares machine learning models across different feature scenarios and evaluates Applicant-Level versus Underwriting-Level default prediction performance.
 
